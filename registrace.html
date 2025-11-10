@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrace draka</title>
+    <link rel="stylesheet" href="styly.css">
+</head>
+
+<body>
+    <h1>Registrace draka do soutěže v plivání ohně</h1>
+       <form >
+        <label>
+          Jméno draka: <br><input type="text" name="jmeno" required>
+        </label>
+      
+   <br><br>
+
+        <label>Pohlaví:</label> <br>
+        <label><input type="radio" name="pohlavi" value="samec" required> Samec</label>
+        <label><input type="radio" name="pohlavi" value="samice" required> Samice</label>
+
+      <br><br>
+
+        <label>
+          Datum narození:<br>
+          <input type="date" name="narozeni" max="2015-11-10" required>
+        </label>
+
+      <br><br>
+
+        <label>
+          Barva šupin:<br>
+          <input type="color" name="barva" value="#00ff00">
+        </label>
+      
+        <br><br>
+     
+        <label>
+          Počet sežraných osob:<br>
+          <input type="number" name="sezrani" min="0" max="1000" step="1">
+        </label>
+      
+        <br><br>
+
+        <label>
+            Délka ohnivého dechu (v metrech):
+          </label>
+          <div class="range-container">
+            <span>0</span>
+            <input type="range" id="ohnivy_dech" name="ohnivy_dech" min="0" max="100" value="50" oninput="hodnota.value = this.value">
+            <span>100</span>
+            <output name="hodnota" id="hodnota">50</output> m
+          </div>
+      
+        <br><br>
+
+        <label>
+          <input type="checkbox" name="certifikat"> Má certifikát nehořlavosti
+        </label>
+      
+        <br><br>
+
+        <label>
+          Letový kód draka:<br>
+          <input type="text" name="letovy_kod" pattern="[A-Z]{2}-\d+[A-Z]" placeholder="Např. CZ-48P" required>
+        </label>
+      
+        <br><br>
+
+        <label>
+          Obrázek draka:<br>
+          <input type="file" name="obrazek" accept="image/*">
+        </label>
+      
+        <br><br>
+
+        <label>
+          Disciplíny (držte Ctrl pro více výběrů):<br>
+          <select name="discipliny" multiple size="3">
+            <option>Plivání ohně na cíl</option>
+            <option>Nejhlasitější řev</option>
+            <option>Let mezi sopkami</option>
+          </select>
+        </label>
+      
+        <br><br>
+        <input type="submit" value="Odeslat">
+
+        <br><br>
+        <div class="formular-tlacitka">
+            <input type="reset" value="Reset">
+          </div>
+      </form>
+      
+      <div class="ucet">
+        <legend>Účet draka</legend>
+      
+        <label>
+          Email:
+          <input type="email" name="email" placeholder="např. ohnivy@drak.cz" required>
+        </label>
+      
+        <label>
+          Heslo:
+          <input type="password" name="heslo" required>
+        </label>
+    </div>
+</body>
+</html>

@@ -1,0 +1,138 @@
+body {
+    background-image: url("pozadi.jpg");
+  }
+  
+  /* Nadpis */
+  h1 {
+    text-align: center;
+    color:	#ffffff;
+    margin-bottom: 30px;
+    background: rgb(255, 0, 0);
+  }
+  
+  /* Formulář */
+  form {
+    max-width: 500px;
+    margin: 0 auto;
+    background: rgba(255, 42, 42, 0.678);
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(223, 3, 3, 0.637);
+  }
+  
+  /* Popisky */
+  label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #ffffff;
+  }
+  
+  /* Textová pole, datum, čísla, textový vstup atd. */
+  input[type="text"],
+  input[type="date"],
+  input[type="number"],
+  input[type="file"],
+  select {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 5px;
+    border: 1px solid #00000009;
+    border-radius: 6px;
+    background-color: #565f5b;
+    color: #ff0505;
+  }
+  
+  /* Radio a checkbox */
+  input[type="radio"],
+  input[type="checkbox"] {
+    margin-right: 6px;
+  }
+  
+  /* Výběr barvy šupin */
+  input[type="color"] {
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    border: 2px solid #000000;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  /* Posuvník ohnivého dechu */
+  .range-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 5px;
+  }
+  
+  input[type="range"] {
+    width: 100%;
+    accent-color: #ffffff;
+  }
+  
+  output {
+    font-weight: bold;
+    color: #ffffff;
+  }
+  
+  select[multiple] {
+    height: 90px;
+  }
+  
+  input[type="submit"],
+  input[type="reset"] {
+    background-color: #e2a67f;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+  }
+  
+  input[type="submit"]:hover,
+  input[type="reset"]:hover {
+    background-color: #ff9933;
+  }
+  
+  input:focus,
+  select:focus {
+    outline: 2px solid #eb5353;
+    background-color: #3a3a4f;
+  }
+  
+  form::before {
+    content: "🔥";
+    display: block;
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+
+   .ucet {
+    border: 2px solid #ff0000;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-top: 20px;
+    background-color: rgba(255, 0, 0, 0.788); 
+  }
+  
+  fieldset.ucet legend {
+    font-weight: bold;
+    color: #f8ba00;
+    padding: 0 8px;
+    text-shadow: 0 0 5px #fd0303;
+  }
+
+  body {
+    background-image: url("pozadi.jpg");
+    background-repeat: no-repeat;    
+    background-position: center center; 
+    background-size: 600px auto;     
+    background-color: #1a1a1a;        
+  }
