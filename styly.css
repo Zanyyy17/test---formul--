@@ -1,16 +1,36 @@
-body {
-    background-image: url("pozadi.jpg");
+
+.formular-wrapper {
+  position: relative;
+  width: 400px;
+  margin: 100px auto;
+}
+.auticko {
+  position: fixed;
+  top: 40px;
+  left: -50px;
+  font-size: 40px;
+  animation: jizda 4s infinite;
+}
+
+/* Animace jízdy */
+@keyframes jizda {
+  0% {
+      left: 110%;
+      animation-timing-function: ease-in;
   }
-  
-  /* Nadpis */
+  100% {
+      left:-50px;
+  }
+
+}
+
   h1 {
     text-align: center;
-    color:	#ffffff;
-    margin-bottom: 30px;
+    color:	#b83333;
+    margin-bottom: 5px;
     background: rgb(255, 0, 0);
   }
   
-  /* Formulář */
   form {
     max-width: 500px;
     margin: 0 auto;
@@ -20,15 +40,13 @@ body {
     box-shadow: 0 0 15px rgba(223, 3, 3, 0.637);
   }
   
-  /* Popisky */
   label {
     display: block;
     margin-top: 12px;
     font-weight: bold;
-    color: #ffffff;
+    color: #ce09090e;
   }
   
-  /* Textová pole, datum, čísla, textový vstup atd. */
   input[type="text"],
   input[type="date"],
   input[type="number"],
@@ -37,29 +55,26 @@ body {
     width: 100%;
     padding: 8px 10px;
     margin-top: 5px;
-    border: 1px solid #00000009;
+    border: 1px solid #994f4f;
     border-radius: 6px;
     background-color: #565f5b;
     color: #ff0505;
   }
   
-  /* Radio a checkbox */
   input[type="radio"],
   input[type="checkbox"] {
     margin-right: 6px;
   }
   
-  /* Výběr barvy šupin */
   input[type="color"] {
     width: 50px;
     height: 50px;
     padding: 0;
-    border: 2px solid #000000;
+    border: 2px solid #681818;
     border-radius: 4px;
     cursor: pointer;
   }
   
-  /* Posuvník ohnivého dechu */
   .range-container {
     display: flex;
     align-items: center;
@@ -69,12 +84,12 @@ body {
   
   input[type="range"] {
     width: 100%;
-    accent-color: #ffffff;
+    accent-color: #e46e6e;
   }
   
   output {
     font-weight: bold;
-    color: #ffffff;
+    color: #b14d4d;
   }
   
   select[multiple] {
@@ -83,8 +98,8 @@ body {
   
   input[type="submit"],
   input[type="reset"] {
-    background-color: #e2a67f;
-    color: #fff;
+    background-color: #5c4536;
+    color: #ad2c2c;
     font-weight: bold;
     border: none;
     border-radius: 6px;
@@ -103,7 +118,7 @@ body {
   input:focus,
   select:focus {
     outline: 2px solid #eb5353;
-    background-color: #3a3a4f;
+    background-color: #580c0c;
   }
   
   form::before {
@@ -134,5 +149,114 @@ body {
     background-repeat: no-repeat;    
     background-position: center center; 
     background-size: 600px auto;     
-    background-color: #1a1a1a;        
+    background-color: #dd2626;        
   }
+
+  input[type="submit"] {
+    transition: all 200ms ease;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    transform: scale(1.2) rotate(2deg);
+    background-color: rgb(111, 22, 33);
+    color: rgb(11, 2, 3);
+}
+
+.formular-tlacitka input[type="reset"] {
+  transition: transform 200ms ease, background-color 200ms ease;
+  display: inline-block;
+  cursor: pointer;
+}
+
+/* Hover efekt */
+.formular-tlacitka input[type="reset"]:hover {
+  transform: translate(10px, 10px);
+  animation: treseni 0.3s infinite alternate;
+}
+
+/* Animace třesení */
+@keyframes treseni {
+  0% {
+      transform: translate(10px, 10px) scale(1);
+  }
+  25% {
+      transform: translate(12px, 8px) scale(1.1);
+  }
+  50% {
+      transform: translate(8px, 12px) scale(0.9);
+  }
+  75% {
+      transform: translate(11px, 9px) scale(1.05);
+  }
+  100% {
+      transform: translate(9px, 11px) scale(0.95);
+  }
+}
+
+/* Po stisknutí */
+.formular-tlacitka input[type="reset"]:active {
+  animation: none;
+  transform: scale(1); /* zpět na 100% */
+  background-color: #555; /* ztmavení */
+}
+
+.formular-wrapper {
+  position: relative;
+  display: inline-block;
+  margin: 50px auto;
+}
+
+form {
+  border: 6px solid #333;
+  padding: 40px;
+  background: rgb(221, 18, 18);
+}
+
+/* ⚙ kolečko */
+.kolo {
+  position: absolute;
+  font-size: 28px;
+  width: 28px;
+  height: 28px;
+  animation: obvod 8s linear infinite;
+}
+
+/* Pohyb po celém VNITŘNÍM obvodu */
+@keyframes obvod {
+
+  /* levý horní roh */
+  0% {
+      top: 6px;
+      left: 6px;
+      transform: rotate(0deg);
+  }
+
+  /* pravý horní roh */
+  25% {
+      top: 6px;
+      left: calc(100% - 34px);
+      transform: rotate(90deg);
+  }
+
+  /* pravý dolní roh */
+  50% {
+      top: calc(100% - 34px);
+      left: calc(100% - 34px);
+      transform: rotate(180deg);
+  }
+
+  /* levý dolní roh */
+  75% {
+      top: calc(100% - 34px);
+      left: 6px;
+      transform: rotate(270deg);
+  }
+
+  /* zpět nahoru */
+  100% {
+      top: 6px;
+      left: 6px;
+      transform: rotate(360deg);
+  }
+}
