@@ -145,11 +145,10 @@
   }
 
   body {
-    background-image: url("pozadi.jpg");
     background-repeat: no-repeat;    
     background-position: center center; 
     background-size: 600px auto;     
-    background-color: #dd2626;        
+    background-color: #e28787;        
   }
 
   input[type="submit"] {
